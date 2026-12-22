@@ -1,0 +1,724 @@
+{
+ "_comment": "Example only, with fake senders. Copy to senders.json (gitignored) and fill in your own Gmail sender lists. Keys must stay the same. account_prefix maps the start of your raw export file names to an account label.",
+ "buckets": {
+  "sender1@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender2@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender3@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender4@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender5@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender6@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender7@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender8@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender9@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender10@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender11@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender12@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender13@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender14@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender15@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender16@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender17@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender18@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender19@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender20@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender21@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender22@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender23@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender24@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender25@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender26@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender27@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender28@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender29@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender30@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender31@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender32@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender33@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender34@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender35@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender36@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender37@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender38@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender39@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender40@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender41@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender42@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender43@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender44@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender45@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender46@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender47@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender48@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender49@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender50@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender51@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender52@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender53@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender54@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender55@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender56@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender57@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender58@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender59@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender60@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender61@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender62@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender63@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender64@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender65@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender66@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender67@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender68@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender69@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender70@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender71@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender72@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender73@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender74@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender75@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender76@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender77@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender78@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender79@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender80@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender81@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender82@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender83@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender84@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender85@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender86@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender87@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender88@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender89@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender90@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender91@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender92@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender93@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender94@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender95@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender96@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender97@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender98@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender99@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender100@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender101@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender102@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender103@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender104@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender105@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender106@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender107@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender108@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender109@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender110@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender111@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender112@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender113@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender114@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender115@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender116@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender117@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender118@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender119@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender120@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender121@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender122@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender123@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender124@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender125@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender126@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender127@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender128@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender129@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ]
+ },
+ "overrides": [
+  "sender1@example.com"
+ ],
+ "trash_senders": [
+  "sender1@example.com",
+  "sender2@example.com"
+ ],
+ "extra_trash_senders": [
+  "sender1@example.com",
+  "sender2@example.com"
+ ],
+ "archive_decisions": {
+  "sender1@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender2@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender3@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender4@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender5@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender6@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender7@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender8@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender9@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender10@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender11@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender12@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender13@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender14@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender15@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender16@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender17@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender18@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender19@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender20@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender21@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender22@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender23@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ]
+ },
+ "decide_decisions": {
+  "sender1@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender2@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender3@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender4@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender5@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender6@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender7@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender8@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender9@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender10@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender11@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender12@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender13@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender14@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender15@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender16@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender17@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender18@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender19@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ],
+  "sender20@example.com": [
+   "sender1@example.com",
+   "sender2@example.com"
+  ]
+ },
+ "notes_to_self_sender": "me@example.com",
+ "account_emails": {
+  "account-a": "account-a@example.com",
+  "account-b": "account-b@example.com"
+ },
+ "account_labels": [
+  "account-a",
+  "account-b"
+ ],
+ "account_prefix": {
+  "account-a": "account-a",
+  "account-b": "account-b"
+ },
+ "notes_to_self_account": "account-a",
+ "own_address_regex": "^(account-a|account-b|my\\.other)@",
+ "family_name_hint": "example-family-name"
+}
